@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Nabila Kusuma Wardani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="nav-logo">Nabila Kusuma Wardani</a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#tentang" class="nav-link">Tentang Saya</a>
+            <a href="#ekstrakurikuler" class="nav-link">Ekstrakurikuler</a>
+            <a href="#pkl" class="nav-link">PKL</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-text">
+            <p class="hero-greeting">Halo, Saya</p>
+            <h1 class="hero-name">Nabila Kusuma Wardani</h1>
+            <p class="hero-subtitle">Pelajar SMKN Pringkuku | Teknik Komputer dan Jaringan</p>
+            <p class="hero-desc">
+                Saya adalah siswa jurusan Teknik Komputer dan Jaringan yang tertarik mempelajari
+                teknologi, coding, dan pengembangan website.
+            </p>
+            <a href="#tentang" class="btn-primary">Lihat Profil</a>
+        </div>
+        <div class="hero-photo">
+            <img src="assets/image/download.jpeg" alt="Foto Profil Nabila Kusuma Wardani"
+                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x300.png?text=Foto+Profil';">
+        </div>
+    </div>
+</section>
+
+<!-- ========== TENTANG SAYA ========== -->
+<section id="tentang" class="section fade-in">
+    <h2 class="section-title">Tentang Saya</h2>
+    <p class="section-text">
+        Saya adalah Nabila Kusuma Wardani, siswa SMKN Pringkuku dari jurusan
+        Teknik Komputer dan Jaringan. Saya memiliki hobi memasak dan
+        memiliki cita-cita menjadi perawat. Selain belajar di sekolah,
+        saya juga aktif mengikuti kegiatan ekstrakurikuler dan mendapatkan pengalaman selama PKL
+        di bidang teknologi.
+    </p>
+</section>
+
+<!-- ========== DATA DIRI ========== -->
+<section id="data-diri" class="section fade-in">
+    <h2 class="section-title">Data Diri</h2>
+    <div class="grid-card">
+        <div class="card">
+            <span class="card-icon">🙍</span>
+            <h3>Nama</h3>
+            <p>Nabila Kusuma Wardani</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">🏫</span>
+            <h3>Asal Sekolah</h3>
+            <p>SMKN Pringkuku</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">💻</span>
+            <h3>Jurusan</h3>
+            <p>Teknik Komputer dan Jaringan</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">🎯</span>
+            <h3>Hobi</h3>
+            <p>Memasak</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">⭐</span>
+            <h3>Cita-cita</h3>
+            <p>Perawat</p>
+        </div>
+    </div>
+</section>
+
+<!-- ========== HOBI & CITA-CITA ========== -->
+<section id="hobi-citacita" class="section fade-in">
+    <h2 class="section-title">Hobi dan Cita-cita</h2>
+    <div class="grid-card grid-2">
+        <div class="card">
+            <h3>Hobi: Memasak</h3>
+            <p>Memasak merupakan salah satu kegiatan yang saya sukai.</p>
+        </div>
+        <div class="card">
+            <h3>Cita-cita: Perawat</h3>
+            <p>Saya memiliki cita-cita menjadi perawat dan ingin terus belajar untuk mencapai tujuan tersebut.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ========== EKSTRAKURIKULER ========== -->
+<section id="ekstrakurikuler" class="section fade-in">
+    <h2 class="section-title">Ekstrakurikuler</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>Pramuka</h3>
+            <span class="badge-lokasi">Sekolah</span>
+        </div>
+        <!--
+            Tambahkan ekstrakurikuler lain di sini dengan menyalin blok
+            .timeline-item di atas. Ganti "Sekolah" dengan "Luar Sekolah"
+            jika kegiatannya dilakukan di luar sekolah.
+        -->
+    </div>
+</section>
+
+<!-- ========== PENGALAMAN PKL ========== -->
+<section id="pkl" class="section fade-in">
+    <h2 class="section-title">Pengalaman PKL</h2>
+    <div class="card pkl-card">
+        <h3>UTDI</h3>
+        <p class="pkl-subtitle">Universitas Teknologi Digital Indonesia</p>
+        <p>
+            Melaksanakan PKL di UTDI (Universitas Teknologi Digital Indonesia) pada bagian software.
+            Selama PKL, belajar membuat website dan mempelajari algoritma dasar pemrograman.
+        </p>
+        <div class="badge-group">
+            <span class="badge">Website Development</span>
+            <span class="badge">Coding</span>
+            <span class="badge">Algoritma Dasar</span>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <p>Nabila Kusuma Wardani</p>
+    <p>SMKN Pringkuku — Teknik Komputer dan Jaringan</p>
+    <p class="copyright">&copy; 2026 Nabila Kusuma Wardani</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
